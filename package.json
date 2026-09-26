@@ -21,6 +21,6 @@
 	},
 	"type": "module",
 	"dependencies": {
-		"bulma": "^1.0.4"
+		"@gxorge/gweb": "github:gxorge/gweb3#package-restructure"
 	}
 }

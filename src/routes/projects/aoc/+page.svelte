@@ -1,5 +1,5 @@
 <script lang="ts">
-    import '$lib/HeroTitle.scss';
+    import '@gxorge/gweb/HeroTitle.scss';
     import BackBreadcrum from '$lib/BackBreadcrum.svelte';
 </script>
 
