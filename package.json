@@ -1,6 +1,6 @@
 {
 	"name": "ghott.me",
-	"version": "1.8.1",
+	"version": "1.9.0",
 	"private": true,
 	"scripts": {
 		"dev": "vite dev",
@@ -9,18 +9,24 @@
 		"check": "svelte-kit sync && svelte-check --tsconfig ./jsconfig.json",
 		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./jsconfig.json --watch"
 	},
+	"imports": {
+		"#lib/*": "./src/lib/*"
+	},
 	"devDependencies": {
-		"@sveltejs/adapter-static": "^3.0.0",
-		"@sveltejs/kit": "^2.22.2",
-		"@sveltejs/vite-plugin-svelte": "^5.1.0",
+		"@sveltejs/adapter-static": "^4.0.1",
+		"@sveltejs/kit": "^3.5.2",
+		"@sveltejs/vite-plugin-svelte": "^7.3.0",
 		"sass": "^1.89.2",
-		"svelte": "^5.35.4",
-		"svelte-check": "^4.2.2",
-		"typescript": "^5.8.3",
-		"vite": "^6.0.0"
+		"svelte": "^5.59.2",
+		"svelte-check": "^4.7.5",
+		"typescript": "^6.0.3",
+		"vite": "^8.2.1"
 	},
 	"type": "module",
 	"dependencies": {
-		"@gxorge/gweb": "github:gxorge/gweb3#3.10.1"
+		"@gxorge/gweb": "github:gxorge/gweb3#3.11.0"
+	},
+	"engines": {
+		"node": ">=22.17"
 	}
 }
