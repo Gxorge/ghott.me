@@ -1,5 +1,5 @@
 <script lang="ts">
-    import HeroTitle from '$lib/HeroTitle.svelte';
+    import { HeroTitle } from '@gxorge/gweb';
     import BackBreadcrum from '$lib/BackBreadcrum.svelte';
     import { page }  from '$app/stores';
 </script>    
