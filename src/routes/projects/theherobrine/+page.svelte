@@ -1,6 +1,6 @@
 <script lang="ts">
     import '@gxorge/gweb/HeroTitle.scss';
-    import BackBreadcrum from '$lib/BackBreadcrum.svelte';
+    import BackBreadcrum from '#lib/BackBreadcrum.svelte';
 </script>
 
 <svelte:head>
