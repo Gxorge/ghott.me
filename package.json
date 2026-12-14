@@ -1,6 +1,6 @@
 {
 	"name": "ghott.me",
-	"version": "1.8",
+	"version": "1.8.1",
 	"private": true,
 	"scripts": {
 		"dev": "vite dev",
@@ -21,6 +21,6 @@
 	},
 	"type": "module",
 	"dependencies": {
-		"@gxorge/gweb": "github:gxorge/gweb3#3.10.0"
+		"@gxorge/gweb": "github:gxorge/gweb3#3.10.1"
 	}
 }
