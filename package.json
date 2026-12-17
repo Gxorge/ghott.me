@@ -1,6 +1,6 @@
 {
 	"name": "ghott.me",
-	"version": "1.9.0",
+	"version": "1.10.0",
 	"private": true,
 	"scripts": {
 		"dev": "vite dev",
@@ -24,6 +24,7 @@
 	},
 	"type": "module",
 	"dependencies": {
+		"@fontsource/montserrat": "^5.3.1",
 		"@gxorge/gweb": "github:gxorge/gweb3#3.11.0"
 	},
 	"engines": {

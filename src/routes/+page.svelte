@@ -16,7 +16,7 @@
     <div class="content">
         <p>
             I'm a student from the UK studying a bachelor's degree in Cybersecurity.
-            I enjoy exploring new technology and I'm passionate about building and managing computer networks.
+            I enjoy exploring new technology, building and managing computer networks, and pursuing a passion for life safety systems.
         </p>
 
         <h2>My Experience</h2>
@@ -42,9 +42,9 @@
             Here you can find <a href="/projects">a brief list of projects</a> I have completed or are in-progress.
         </p>
 
-        <h2>The Fire Lab</h2>
+        <!--<h2>The Fire Lab</h2>
         <p class="gweb-link-black">
             Check out my interest in fire detection equipment at <a href="/fire">the fire lab</a>.
-        </p>
+        </p>-->
     </div>
 </section>

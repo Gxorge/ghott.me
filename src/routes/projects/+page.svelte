@@ -17,6 +17,11 @@
     <div class="content">
         <BackBreadcrum/>
 
+        <h2 class="gweb-link-black"><a href="projects/opfirellama">OP:FIRELLAMA</a> - 2026-2027</h2>
+        <p>
+            For my Aston University final year project module, I created an all-in-one fire alarm monitoring and compliance solution.
+        </p>
+
         <h2 class="gweb-link-black"><a href="projects/wmrpis">West Midlands Railway PIS Emulator</a> - 2025</h2>
         <p>
             A remake of the West Midlands Railway passenger-information-system used on their Class 172 fleet. 
