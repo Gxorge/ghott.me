@@ -7,7 +7,7 @@
     <title>TKM Puller | George Hotten</title>
     <meta content="TKM Puller | George Hotten" property="og:title" />
     <meta content="Making my life easier at TK Maxx." property="og:description" />
-    <meta content="https://george.hotten.uk/tkmpuller" property="og:url" />
+    <meta content="https://george.hotten.uk/projects/projects/tkmpuller" property="og:url" />
     <meta content="https://george.hotten.uk/favicon.png" property="og:image" />
     <meta name="theme-color" content="#004494">
 </svelte:head>

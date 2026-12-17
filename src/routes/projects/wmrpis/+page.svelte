@@ -6,8 +6,8 @@
 <svelte:head>
     <title>West Midlands Railway PIS Emulator | George Hotten</title>
     <meta content="West Midlands Railway PIS Emulator | George Hotten" property="og:title" />
-    <meta content="Making my life easier at TK Maxx." property="og:description" />
-    <meta content="https://george.hotten.uk/tkmpuller" property="og:url" />
+    <meta content="Because who doesn't want to imagine they're on a train?" property="og:description" />
+    <meta content="https://george.hotten.uk/projects/wmrpis" property="og:url" />
     <meta content="https://george.hotten.uk/favicon.png" property="og:image" />
     <meta name="theme-color" content="#004494">
 </svelte:head>

@@ -7,7 +7,7 @@
     <title>UHC Center | George Hotten</title>
     <meta content="UHC Center | George Hotten" property="og:title" />
     <meta content="A minecraft UHC network." property="og:description" />
-    <meta content="https://george.hotten.uk/uhccenter" property="og:url" />
+    <meta content="https://george.hotten.uk/projects/uhccenter" property="og:url" />
     <meta content="https://george.hotten.uk/favicon.png" property="og:image" />
     <meta name="theme-color" content="#fe9e0e">
 </svelte:head>

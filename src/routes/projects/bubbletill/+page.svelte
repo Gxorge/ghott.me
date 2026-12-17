@@ -7,7 +7,7 @@
     <title>Bubbletill | George Hotten</title>
     <meta content="Bubbletill | George Hotten" property="og:title" />
     <meta content="My passion project, an all-in-one retail solution." property="og:description" />
-    <meta content="https://george.hotten.uk/bubbletill" property="og:url" />
+    <meta content="https://george.hotten.uk/projects/bubbletill" property="og:url" />
     <meta content="https://george.hotten.uk/favicon.png" property="og:image" />
     <meta name="theme-color" content="#004494">
 </svelte:head>

@@ -7,7 +7,7 @@
     <title>Surya | George Hotten</title>
     <meta content="Surya Real Estate | George Hotten" property="og:title" />
     <meta content="A real estate website created for my BTEC qualification." property="og:description" />
-    <meta content="https://george.hotten.uk/surya" property="og:url" />
+    <meta content="https://george.hotten.uk/projects/surya" property="og:url" />
     <meta content="https://george.hotten.uk/favicon.png" property="og:image" />
     <meta name="theme-color" content="#485fc7">
 </svelte:head>

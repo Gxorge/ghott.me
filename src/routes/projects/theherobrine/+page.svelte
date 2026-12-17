@@ -7,7 +7,7 @@
     <title>TheHerobrine! | George Hotten</title>
     <meta content="TheHerobrine! | George Hotten" property="og:title" />
     <meta content="A remake of a minigame from the Minecraft server 'The Hive'" property="og:description" />
-    <meta content="https://george.hotten.uk/theherobrine" property="og:url" />
+    <meta content="https://george.hotten.uk/projects/theherobrine" property="og:url" />
     <meta content="https://george.hotten.uk/favicon.png" property="og:image" />
     <meta name="theme-color" content="#000000">
 </svelte:head>

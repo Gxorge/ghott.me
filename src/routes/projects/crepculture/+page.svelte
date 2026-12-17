@@ -7,7 +7,7 @@
     <title>Crep Culture | George Hotten</title>
     <meta content="Crep Culture | George Hotten" property="og:title" />
     <meta content="A shoe selling website created for my university qualification." property="og:description" />
-    <meta content="https://george.hotten.uk/crepculture" property="og:url" />
+    <meta content="https://george.hotten.uk/projects/crepculture" property="og:url" />
     <meta content="https://george.hotten.uk/favicon.png" property="og:image" />
     <meta name="theme-color" content="#485fc7">
 </svelte:head>

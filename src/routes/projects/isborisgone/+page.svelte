@@ -7,7 +7,7 @@
     <title>Is Boris Gone? | George Hotten</title>
     <meta content="Is Boris Gone? | George Hotten" property="og:title" />
     <meta content="A silly website to track when the UK PM Boris Johnson resigns." property="og:description" />
-    <meta content="https://george.hotten.uk/isborisgone" property="og:url" />
+    <meta content="https://george.hotten.uk/projects/isborisgone" property="og:url" />
     <meta content="https://george.hotten.uk/favicon.png" property="og:image" />
     <meta name="theme-color" content="#713f12">
 </svelte:head>
